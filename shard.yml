@@ -1,0 +1,10 @@
+name: ara4732
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stage Lighting Chronicler — stage lighting chronicler with timeline, milestones, notes and retrospective (ARA 4732, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4732:
+    main: src/main.cr
